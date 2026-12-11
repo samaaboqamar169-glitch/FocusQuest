@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusQuest - Gamified Study & Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚔️ FocusQuest</h1>
+      <p>Turn your daily study tasks into an epic adventure!</p>
+    </header>
+
+    <!-- Player Stats & Level -->
+    <section class="stats-card">
+      <div class="level-info">
+        <span class="badge" id="rankTitle">Novice Learner 🌱</span>
+        <h2>Level <span id="level">1</span></h2>
+      </div>
+      <div class="xp-bar-container">
+        <div class="xp-bar" id="xpBar"></div>
+      </div>
+      <p class="xp-text"><span id="xp">0</span> / 100 XP to next level</p>
+    </section>
+
+    <!-- Pomodoro Timer -->
+    <section class="timer-card">
+      <h3>⏱️ Focus Timer (+30 XP on completion)</h3>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="timer-controls">
+        <button id="startTimer" class="btn primary">Start Focus</button>
+        <button id="resetTimer" class="btn secondary">Reset</button>
+      </div>
+    </section>
+
+    <!-- Add Task -->
+    <section class="task-section">
+      <h3>📜 Quest Log (Tasks)</h3>
+      <div class="task-input-group">
+        <input type="text" id="taskInput" placeholder="Enter a study task (e.g., Solve 10 math problems)..." />
+        <select id="taskDifficulty">
+          <option value="10">Easy (+10 XP)</option>
+          <option value="25">Medium (+25 XP)</option>
+          <option value="50">Boss Quest (+50 XP)</option>
+        </select>
+        <button id="addTaskBtn" class="btn primary">Add Quest</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </div>
+
+  <div id="toast" class="toast">🎉 Level Up! Keep going!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
